@@ -12,23 +12,30 @@
 ***
 
 ### Protótipos de tela:
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Lista.jpg|alt=lista]]
 Lista de eventos
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Intercao_opcoes.jpg|interacao]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Lista.jpg|alt=lista]]
+
 Interação: criar grupo/evento
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Evento_opcoes.jpg|alt=opcoes]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Intercao_opcoes.jpg|interacao]]
+
 Interação: opções de evento
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Evento.jpg|alt=evento]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Evento_opcoes.jpg|alt=opcoes]]
+
 Evento
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Grupo.jpg|alt=grupo]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Evento.jpg|alt=evento]]
+
 Grupo
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Semana.jpg|alt=semana]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Grupo.jpg|alt=grupo]]
+
 Semana
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Relatorio.jpg|alt=relatorio]]
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Semana.jpg|alt=semana]]
+
 Relatório
+
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Relatorio.jpg|alt=relatorio]]
