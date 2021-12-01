@@ -3,7 +3,7 @@
 
 **Business case:** No dia a dia moderno o cidadão possui muitas responsabilidades com que se preocupar, entre trabalho, estudo, saúde e projetos pessoais existem muitas tarefas potenciais para gerir. O Weekly Planner providencia um meio fácil de estruturar os diferentes eventos e deveres que podem decorrer ao longo da semana e mês por meio de design intuitivo e fácil configuração. A plataforma providência assistência ao estruturar uma rotina organizada e assim otimiza o tempo do usuário, melhorando sua produtividade e o ajudando a cumprir as suas tarefas.
 
-**Processo de negócio principal:** 
+**Processo de negócio principal:** O usuário cria grupos para classificar diferentes eventos (por exemplo: Estágio, Trabalho, Academia, PSW, etc), em seguida o usuário pode criar os eventos, indicando a qual grupo o evento pertence, com que frequência irá ocorrer (cada dia, semanalmente,etc), e o horário do evento. Assim a plataforma é utilizada para estruturar a rotina, com o usuário podendo visualizar os eventos que irão decorrer numa estrutura que mostra os horários do dia como também dos outros dias da semana.  
 
 **Casos de uso:** Visualizar Semana(1 caso de uso), Visualizar Calendário(1 caso de uso), Agendar Evento(4 casos de uso - CRUD - Create, Read, Update, Delete), Criar grupo(4 casos de uso - CRUD), Gerir Tarefa(4 casos de uso - CRUD), Criar relatório(4 casos de uso CRUD). Total de 18 casos de uso.
 
