@@ -7,7 +7,7 @@
 
 **Casos de uso:** Visualizar Semana(1 caso de uso), Visualizar Calendário(1 caso de uso), Agendar Evento(4 casos de uso - CRUD - Create, Read, Update, Delete), Criar grupo(4 casos de uso - CRUD), Gerir Tarefa(4 casos de uso - CRUD), Criar relatório(4 casos de uso CRUD). Total de 18 casos de uso.
 
-**Entidades:** Calendário, Semana, Tarefa, Evento
+**Entidades:** Calendário, Semana, Evento/Grupo, Relatório
 
 ***
 
