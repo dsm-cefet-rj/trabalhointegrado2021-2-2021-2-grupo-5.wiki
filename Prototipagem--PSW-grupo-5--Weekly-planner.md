@@ -1,2 +1,16 @@
 ## Weekly Planner
-**Propósito**:Concatenar e organizar informações a respeito do planejamento e cronograma semanal de seus usuários.
+**Propósito:** Concatenar e organizar informações a respeito do planejamento e cronograma semanal de seus usuários.
+
+**Business case:** No dia a dia moderno o cidadão possui muitas responsabilidades com que se preocupar, entre trabalho, estudo, saúde e projetos pessoais existem muitas tarefas potenciais para gerir. Sendo assim o Weekly Planner providencia um meio fácil de estruturar os diferentes eventos e deveres que podem decorrer ao longo da semana e mês por meio de design intuitivo e fácil configuração. A plataforma providência assistência ao estruturar uma rotina organizada e assim otimiza o tempo do usuário, assim melhorando sua produtividade e o ajudando a cumprir as suas tarefas.
+
+**Processo de negócio principal:** 
+
+**Casos de uso:** Visualizar Semana(1 caso de uso), Visualizar Calendário(1 caso de uso), Agendar Evento(4 casos de uso - CRUD - Create, Read, Update, Delete), Criar grupo(4 casos de uso - CRUD), Gerir Tarefa(4 casos de uso - CRUD), Criar relatório(2 casos de uso CR). Total de 16 casos de uso.
+
+**Entidades:** Calendário, Semana, Tarefa, Evento
+
+***
+
+### Protótipos de tela:
+
+
