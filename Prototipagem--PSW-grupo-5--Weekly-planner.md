@@ -5,7 +5,7 @@
 
 **Processo de negócio principal:** 
 
-**Casos de uso:** Visualizar Semana(1 caso de uso), Visualizar Calendário(1 caso de uso), Agendar Evento(4 casos de uso - CRUD - Create, Read, Update, Delete), Criar grupo(4 casos de uso - CRUD), Gerir Tarefa(4 casos de uso - CRUD), Criar relatório(2 casos de uso CR). Total de 16 casos de uso.
+**Casos de uso:** Visualizar Semana(1 caso de uso), Visualizar Calendário(1 caso de uso), Agendar Evento(4 casos de uso - CRUD - Create, Read, Update, Delete), Criar grupo(4 casos de uso - CRUD), Gerir Tarefa(4 casos de uso - CRUD), Criar relatório(4 casos de uso CRUD). Total de 18 casos de uso.
 
 **Entidades:** Calendário, Semana, Tarefa, Evento
 
