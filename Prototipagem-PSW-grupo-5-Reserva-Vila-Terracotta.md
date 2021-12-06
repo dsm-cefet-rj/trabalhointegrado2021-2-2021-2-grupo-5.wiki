@@ -18,10 +18,17 @@
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Perfil Funcionalidade.jpg|alt=matriz perfil funcionalidade]]
 
 **Priorização de Requisitos:**
+
 1-Manter Reserva
+
 2-Visualizar Quartos
+
 3-Manter Conta
+
 4-Manter Quarto
+
 5-Atribuir quarto ao cliente
+
 6-Logar como Cliente
+
 7-Logar como Gerente
