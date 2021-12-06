@@ -12,3 +12,7 @@
 **Matriz CRUD:**
 
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/CRUD.jpg|alt=matriz crud]]
+
+**Matriz Perfil X Funcionalidade:**
+
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Perfil Funcionalidade.jpg|alt=matriz perfil funcionalidade]]
