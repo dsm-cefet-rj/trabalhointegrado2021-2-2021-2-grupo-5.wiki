@@ -8,3 +8,7 @@
 **Casos de uso(16 no total):**  Manter conta(4 casos de uso CRUD), Manter reserva (4 casos de uso CRUD), Visualizar lista de quartos (1 caso de uso), Manter Quarto (4 casos de uso CRUD), Logar como Cliente(1 caso de uso, Logar como gerente (1 caso de uso), Atribuir quarto ao cliente(1 caso de uso)
 
 **Entidades:** Hóspede, Gerência, Reserva, Quarto 
+
+**Matriz CRUD:**
+
+[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/CRUD.jpg|alt=matriz crud]]
