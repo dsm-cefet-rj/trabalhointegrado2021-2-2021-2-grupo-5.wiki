@@ -1,4 +1,4 @@
-## Resva Vila Terracota
+## Reserva Vila Terracotta
 **Propósito:** Possibilitar a reserva de forma simples e direta pela plataforma. Permitir o controle das reservas pelos proprietários da Pousada Villa Terracotta.
 
 **Business case:** Uma plataforma para pousadas é uma importante ferramenta para promover o local e ser um fator decisivo para um possível hóspede decidir fazer ou não uma reserva. Dessa forma, facilitar a reserva é crucial para garantir uma boa experiência para o potencial cliente e aumentar a captação de hóspedes. Além disso, é possível reduzir os custos de comissões de outras plataformas e fazer promoções específicas por temporada. Esta plataforma para a Pousada Villa Terracotta também conseguiria facilitar o controle de reservas que é essencial para evitar possíveis erros e transtornos, garantindo que a qualidade do serviço prestado não seja afetada.
