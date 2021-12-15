@@ -3,11 +3,19 @@
 
 **Business case:** Uma plataforma para pousadas é uma importante ferramenta para promover o local e ser um fator decisivo para um possível hóspede decidir fazer ou não uma reserva. Dessa forma, facilitar a reserva é crucial para garantir uma boa experiência para o potencial cliente e aumentar a captação de hóspedes. Além disso, é possível reduzir os custos de comissões de outras plataformas e fazer promoções específicas por temporada. Esta plataforma para a Pousada Villa Terracotta também conseguiria facilitar o controle de reservas que é essencial para evitar possíveis erros e transtornos, garantindo que a qualidade do serviço prestado não seja afetada.
 
-**Processo de negócio principal:** Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o cliente insere os dados pessoais, tais como nome completo, CPF, telefone, email. Em seguida faz a resrva informando a data de check-in e check-out e a quantidade de hóspedes. Posteriormente, o sistema informa se há disponibilidade nas datas selecionadas, faz a cotação e retorna os valores na tela. . E por fim o cliente será redirecionado para a página de pagamento para inserir o método de pagamento. E por fim, se o pagamento for aprovado, a reserva é confirmada e será enviado um e-mail de confirmação para o e-mail cadastrado pelo cliente.
+**Processo de negócio principal:** Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o cliente insere os dados pessoais, tais como nome completo, CPF, telefone, email. Em seguida faz a reserva informando a data de check-in e check-out e a quantidade de hóspedes. Posteriormente, o sistema informa se há disponibilidade nas datas selecionadas, faz a cotação e retorna os valores na tela. . E por fim o cliente será redirecionado para a página de pagamento para inserir o método de pagamento. E por fim, se o pagamento for aprovado, a reserva é confirmada e será enviado um e-mail de confirmação para o e-mail cadastrado pelo cliente.
 
 **Casos de uso(16 no total):**  Manter conta(4 casos de uso CRUD), Manter reserva (4 casos de uso CRUD), Visualizar lista de quartos (1 caso de uso), Manter Quarto (4 casos de uso CRUD), Logar como Cliente(1 caso de uso, Logar como gerente (1 caso de uso), Atribuir quarto ao cliente(1 caso de uso)
 
-**Entidades:** Hóspede(Lucas), Gerência(Livia), Reserva(Davi), Quarto(Rafael) 
+**Entidades:**
+
+Agenda(Lucas)
+
+Financeiro(Livia)
+
+Reserva(Davi)
+
+Quarto(Rafael) 
 
 **Matriz CRUD:**
 
