@@ -10,6 +10,7 @@ Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o 
 
 ### Casos de uso(14 no total)
 
+|---|---|
 |Manter conta|4 casos de uso CRUD|
 |Manter reserva|4 casos de uso CRUD|
 |Visualizar lista de quartos|1 caso de uso|
@@ -18,6 +19,7 @@ Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o 
 
 ### Relação Entidades x Integrantes
 
+|---|---|
 |Agenda|Lucas|
 |Eventos|Livia|
 |Reserva|Davi|
