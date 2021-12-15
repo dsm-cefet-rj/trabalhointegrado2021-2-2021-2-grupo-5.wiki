@@ -5,7 +5,7 @@
 
 **Processo de negócio principal:** Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o cliente insere os dados pessoais, tais como nome completo, CPF, telefone, email. Em seguida faz a reserva informando a data de check-in e check-out e a quantidade de hóspedes. Posteriormente, o sistema informa se há disponibilidade nas datas selecionadas, faz a cotação e retorna os valores na tela. . E por fim o cliente será redirecionado para a página de pagamento para inserir o método de pagamento. E por fim, se o pagamento for aprovado, a reserva é confirmada e será enviado um e-mail de confirmação para o e-mail cadastrado pelo cliente.
 
-**Casos de uso(16 no total):**  Manter conta(4 casos de uso CRUD), Manter reserva (4 casos de uso CRUD), Visualizar lista de quartos (1 caso de uso), Manter Quarto (4 casos de uso CRUD), Logar como Cliente(1 caso de uso, Logar como gerente (1 caso de uso), Atribuir quarto ao cliente(1 caso de uso)
+**Casos de uso(14 no total):**  Manter conta(4 casos de uso CRUD), Manter reserva (4 casos de uso CRUD), Visualizar lista de quartos (1 caso de uso), Manter Quarto (4 casos de uso CRUD), Atribuir quarto ao cliente(1 caso de uso)
 
 **Entidades:**
 
