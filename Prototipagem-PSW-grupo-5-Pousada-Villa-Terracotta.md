@@ -19,6 +19,7 @@ Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o 
 
 ### Relação Entidades x Integrantes
 
+|||
 |---|---|
 |Agenda|Lucas|
 |Eventos|Livia|
