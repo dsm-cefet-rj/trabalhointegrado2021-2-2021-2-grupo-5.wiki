@@ -19,6 +19,11 @@ Quarto(Rafael)
 
 **Matriz CRUD:**
 
+|---|Agenda|Reserva|Financeiro|Quarto|
+|---|---|---|---|---|
+|Manter conta|
+|Manter reserva|
+
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/CRUD.jpg|alt=matriz crud]]
 
 **Matriz Perfil X Funcionalidade:**
