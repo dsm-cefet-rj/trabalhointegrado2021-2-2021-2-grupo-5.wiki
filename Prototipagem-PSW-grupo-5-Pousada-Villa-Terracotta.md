@@ -22,10 +22,10 @@ Quarto(Rafael)
 ||Agenda|Reserva|Financeiro|Quarto|
 |---|---|---|---|---|
 |Manter conta|CRUD||CRUD||
-|Manter reserva|
-|Visualizar lista de quartos|
-|Manter quarto|
-|Atribuir quarto ao cliente|
+|Manter reserva||CRUD|||
+|Visualizar lista de quartos||||R|
+|Manter quarto||||CRUD|
+|Atribuir quarto ao cliente||R||R|
 
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/CRUD.jpg|alt=matriz crud]]
 
