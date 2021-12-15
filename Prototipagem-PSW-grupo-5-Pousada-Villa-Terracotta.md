@@ -19,7 +19,7 @@ Quarto(Rafael)
 
 **Matriz CRUD:**
 
-|---|Agenda|Reserva|Financeiro|Quarto|
+||Agenda|Reserva|Financeiro|Quarto|
 |---|---|---|---|---|
 |Manter conta|
 |Manter reserva|
