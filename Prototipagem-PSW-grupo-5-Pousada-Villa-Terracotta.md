@@ -27,9 +27,15 @@ Quarto(Rafael)
 |Manter quarto||||CRUD|
 |Atribuir quarto ao cliente||R||R|
 
-[[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/CRUD.jpg|alt=matriz crud]]
-
 **Matriz Perfil X Funcionalidade:**
+
+||Financeiro|Agenda|
+|---|---|---|
+|Manter conta|X|X|
+|Manter reserva|X|X|
+|Visualizar lista de quartos|X|X|
+|Manter quarto|X||
+|Atribuir quarto ao cliente|X||
 
 [[https://github.com/dsm-cefet-rj/trabalhointegrado2021-2-2021-2-grupo-5/blob/main/telas/Perfil Funcionalidade.jpg|alt=matriz perfil funcionalidade]]
 
