@@ -59,7 +59,3 @@ Primeiro o cliente seleciona o tipo de acomodação, a próxima etapa é onde o 
 4-Manter Quarto
 
 5-Atribuir quarto ao cliente
-
-6-Logar como Cliente
-
-7-Logar como Gerente
