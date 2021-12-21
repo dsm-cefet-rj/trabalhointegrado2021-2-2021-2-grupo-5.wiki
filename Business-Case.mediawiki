@@ -1,0 +1,20 @@
+
+ 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+doc teste
+
+
+VPL: R$ 39.405,36
+
+Lifetime value: R$ 3.200  -  Diária de R$ 800, duas reservas por ano, por dois anos.
+
+Período de retorno:  Trabalhando com o período de 6 meses, o investidor reaverá a quantia investida em 18 meses, em 2023. Com um lucro expressivo.
+
+Índice Beneficio-custo: 2,63
+
+Benefícios: O sistema melhoraria a eficiência da pousada, causando menores confusões em relação a reservas e pagamentos, auxiliaria clientes a encontrar quartos que satisfaçam seus horários e necessidades e possivelmente aumentaria o número de clientes com a facilidade de acesso a reservas.
+Riscos: A construção e manutenção desse sistema envolve um valor financeiro que pode não ser retornado caso o número de clientes na pousada não traga os valores necessários ou a implementação do software não aumente o número de clientes e há uma grande incerteza com relação ao turismo no momento, do ponto de vista sanitário com a aparição da variante ominicron e do financeiro, pois possíveis clientes não estão inclinados a gastar com turismo visto as mazelas econômicas geradas pela pandemia.
