@@ -1,11 +1,34 @@
 
- 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+Valores para melhor compreensão
+|Taxa anual|	0,0425|
+|Mão de obra  (progamador)|	30000|
+|Taxa de crescimento de usuários/servidor|	0,5|
+|Taxa de reservas por usuário|	0,4|
+|Churn rate	|0,2|
+|Ganho por reserva	|530|
+|Cac por cliente	|40|
+|investimento inicial|	15000|
 
-doc teste
+Valores set/21 a dez/21
+|Mão de obra inicial|10000|
+|Fluxo de caixa|5000|
+
+
+
+Valores finais
+|Anos|	2.022|	2.023|
+|Mão de obra| 30000|	30000|
+|Usuários|550|825|
+|Reservas|220|330|
+|Churn	|0|44|
+|crescimento de usuários|550|275|
+|CaC	|22.000	|33.000|
+|servidor|200,00|280,00|
+|gastos da manutenção do hotel|60.000|60.000|
+|ganhos	|116.600|174900|
+|gastos totais	|112.200,00|123280,00|
+|fluxo de caixa	|4.400,00|51620,00|
+
 
 
 VPL: R$ 39.405,36
