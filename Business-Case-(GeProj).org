@@ -1,5 +1,5 @@
 
-#Valores para melhor compreensão
+***Valores para melhor compreensão
 |Taxa anual|	0,0425|
 |Mão de obra  (progamador)|	30000|
 |Taxa de crescimento de usuários/servidor|	0,5|
@@ -9,13 +9,13 @@
 |Cac por cliente	|40|
 |investimento inicial|	15000|
 
-#Valores set/21 a dez/21
+***Valores set/21 a dez/21
 |Mão de obra inicial|10000|
 |Fluxo de caixa|5000|
 
 
 
-#Valores finais
+***Valores finais
 |Anos|	2.022|	2.023|
 |Mão de obra| 30000|	30000|
 |Usuários|550|825|
