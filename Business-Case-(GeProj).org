@@ -1,7 +1,7 @@
 
 **** Valores para melhor compreensão
 |Taxa anual|	0,0425|
-|Mão de obra  (progamador)|	30000|
+|Mão de obra equipe ao ano manutenção|	12000|
 |Taxa de crescimento de usuários/servidor|	0,5|
 |Taxa de reservas por usuário|	0,4|
 |Churn rate	|0,2|
