@@ -3,6 +3,6 @@ O projeto consiste na criação de um software para oferecer um controle melhor 
 # EAP
 ![EAP](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/EAP.png?raw=true)
 # Cronograma
-![E](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Cronograma%20paint.png?raw=true)
+![E](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Cronograma%20novo.png?raw=true)
 # Cronograma Visual
 ![Crono1](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/visual.png?raw=true)
