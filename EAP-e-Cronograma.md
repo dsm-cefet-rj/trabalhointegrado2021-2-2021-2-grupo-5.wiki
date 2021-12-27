@@ -1,4 +1,5 @@
-
+# Descrição
+O projeto consiste na criação de um software para oferecer um controle melhor das reservas em pousadas e facilitar o processo no qual estas são realizadas, proporcionando assim,  uma melhor experiência para um potencial cliente e consequentemente gerar um aumento de usuários. Além de reduzir  os custos de comissões com outras plataformas.
 # EAP
 ![EAP](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/EAP.png?raw=true)
 # Cronograma
