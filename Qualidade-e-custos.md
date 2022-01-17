@@ -26,6 +26,8 @@
 - Os testes com a equipe são mais expressivos e testarão todas as partes do código (front-end, back-end, banco de dados para encontrar bugs e corrigi-los, esses testes serão realizados após todas as entregas.
 - A documentação é constantemente atualizada para garantir a consistência do desenvolvimento e outros pontos do software.
 - Nosso controle de qualidade é realizado com o diagrama de Ishikawa e caso seja apresentado elementos negativos no diagrama uma reunião será convocada para solucionar esses elementos negativos.
+
+#Exemplo de diagrama negativo
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/iskawa.png?raw=true)
 
 
