@@ -8,8 +8,8 @@
 # Padrões de qualidade
 
 - O código deve ter arquitetura limpa, para fácil compreensão e solução de problemas. Deve ser bem otimizado para suprir a demanda de acesso e manter a eficiência.  Com funcionamento simples para garantir o bom atendimento da pousada. 
-- As entregas devem ser feitas em períodos de quatro dias, às quinta-feiras, seguindo o cronograma.
-- O banco de dados do software precisa ser bem estruturado para não gerar problemas de segurança. Pois o software poderá lidar com informações sensíveis como CPF, telefones, e-mail e outros.
+- As entregas devem ser feitas em períodos de quatro dias, às quintas-feiras, seguindo o cronograma.
+- O banco de dados do software precisa ser bem estruturado para não gerar problemas de segurança. Pois o software poderá lidar com informações sensíveis como CPF, telefones, e-mail e dados bancários.
  - Algumas partes do projeto não devem ser acessadas por outros grupos além de funcionários da pousada então o código deve possuir limitações de acesso para evitar que grupos indevidos tenham acesso a partes importantes do funcionamento da pousada.
 
 # Metas de qualidade
