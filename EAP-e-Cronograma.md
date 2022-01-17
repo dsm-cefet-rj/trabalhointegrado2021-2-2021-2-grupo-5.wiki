@@ -5,4 +5,4 @@ O projeto consiste na criação de um software para oferecer um controle melhor 
 # Cronograma
 ![E](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Cronograma%20atualizado.png?raw=true)
 # Cronograma Visual
-![Crono1](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/visual.png?raw=true)
+![Crono1](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Cronograma%20%20visual%20atualizado%20(2).png?raw=true)
