@@ -1,6 +1,7 @@
 # Estimativa de custos
-![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Tabela%20geproj.png?raw=true)
 
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Tabela%20geproj.png?raw=true)
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/or%C3%A7amento.png?raw=true)
 
 # Padrões de qualidade
 
