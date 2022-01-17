@@ -18,6 +18,8 @@
 - Software de versionamento (Git)
 - Plataforma de repositórios online (GitHub)
 - Plataforma de comunicação (Microsoft Teams)
+- Plataforma de banco de dados (MongoDB)
+- Plataforma de construção (VsCode)
 
 # Garantia de qualidade
 - Validações semanais nas atualizações realizadas.
