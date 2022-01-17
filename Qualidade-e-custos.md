@@ -20,6 +20,7 @@
 - Plataforma de comunicação (Microsoft Teams)
 - Plataforma de banco de dados (MongoDB)
 - Plataforma de construção (VsCode)
+- Plataforma de servidor (AWS)
 
 # Garantia de qualidade
 - Validações semanais nas atualizações realizadas.
@@ -30,7 +31,7 @@
 - Nosso controle de qualidade é realizado com o diagrama de Ishikawa e caso seja apresentado elementos negativos no diagrama uma reunião será convocada para solucionar esses elementos negativos.
 
 # Exemplo de diagrama negativo
-![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/iskawa.png?raw=true)
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/ishikawa.png?raw=true)
 
 
 
