@@ -1,3 +1,7 @@
+# Estimativa de custos
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Tabela%20geproj.png?raw=true)
+
+
 # Padrões de qualidade
 
 - O código deve ter arquitetura limpa, para fácil compreensão e solução de problemas. Deve ser bem otimizado para suprir a demanda de acesso e manter a eficiência.  Com funcionamento simples para garantir o bom atendimento da pousada. 
