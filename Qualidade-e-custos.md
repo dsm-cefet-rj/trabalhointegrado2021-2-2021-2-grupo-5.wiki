@@ -25,6 +25,8 @@
 - Teremos também os testes com grupos diferentes que serão os futuros usuários do software para coletar algum tipo de problema que o software possua em questão de uso, algum tipo de confusão em acesso,(exemplo, a pagina de criação de evento não é facilmente acessível, ou o sistema de reserva é confuso).
 - Os testes com a equipe são mais expressivos e testarão todas as partes do código (front-end, back-end, banco de dados para encontrar bugs e corrigi-los, esses testes serão realizados após todas as entregas.
 - A documentação é constantemente atualizada para garantir a consistência do desenvolvimento e outros pontos do software.
+- Nosso controle de qualidade é realizado com o diagrama de Ishikawa e caso seja apresentado elementos negativos no diagrama uma reunião será convocada para solucionar esses elementos negativos.
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/iskawa.png?raw=true)
 
 
 
