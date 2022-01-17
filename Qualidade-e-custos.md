@@ -7,7 +7,7 @@
 
 # Metas de qualidade
 
-- O software necessita de uma interface de uso simples com o objetivo de funcionários e clientes possam usar o software com facilidade, principalmente funções como reservas e eventos.
+- O software necessita de uma interface de uso simples com o objetivo de que funcionários e clientes possam usar o software com facilidade, principalmente funções como reservas e eventos.
 - Todas as entregas realizadas, no prazo estipulado e corretas.
 - Dados pessoais dos clientes e funcionários deverão ter o máximo de segurança possível.
 - O código não deverá gerar conflitos em reservas ou eventos sobre nenhuma hipótese (como por exemplo botar dois clientes distintos em um mesmo quarto em um mesmo período).
