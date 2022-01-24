@@ -18,7 +18,6 @@
 - Todas as entregas realizadas, no prazo estipulado e corretas.
 - Dados pessoais dos clientes e funcionários deverão ter o máximo de segurança possível seguindo as bases de confiabilidade e confidencialidade.
 - O código não deverá gerar conflitos em reservas ou eventos sobre nenhuma hipótese (como por exemplo, alocar dois clientes distintos em um mesmo quarto em um mesmo período).
-- Uma sessão de testes será realizada com funcionários e clientes para a coleta de feedback e possíveis modificações, a fim de garantir a qualidade.
 
 # Ferramentas
 - Software de acompanhamento de projeto (Project Libre)
@@ -30,11 +29,7 @@
 - Plataforma de servidor (AWS)
 
 # Garantia de qualidade
-- Validações semanais nas atualizações realizadas.
-- Busca por bugs nas atualizações realizadas.
-- Teremos também os testes com grupos diferentes que serão os futuros usuários do software para coletar algum tipo de problema que o software possua em questão de uso, algum tipo de confusão em acesso,(exemplo, a pagina de criação de evento não é facilmente acessível, ou o sistema de reserva é confuso).
-- Os testes com a equipe são mais expressivos e testarão todas as partes do código (front-end, back-end, banco de dados para encontrar bugs e corrigi-los, esses testes serão realizados após todas as entregas.)
-- A documentação é constantemente atualizada para garantir a consistência do desenvolvimento e outros pontos do software.
+- Validações semanais nas atualizações realizadas, através de reuniões síncronas pelo aplicativo Microsoft Teams ou através da entrega de um vídeo, por parte da equipe de desenvolvimento, mostrando o funcionamento do software.
 - Nosso controle de qualidade é realizado com o diagrama de Ishikawa e caso seja apresentado elementos negativos no diagrama uma reunião será convocada para solucionar esses elementos negativos.
 
 # Exemplo de diagrama negativo
