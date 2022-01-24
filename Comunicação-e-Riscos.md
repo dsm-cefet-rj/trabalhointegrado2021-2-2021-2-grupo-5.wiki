@@ -11,7 +11,7 @@
 # Riscos
 Abaixo, as formas das quais demonstraremos os riscos
 ## EAR
-![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Captura%20de%20tela%202022-01-23%20192209.png?raw=true)
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/amogususussusususuu.png?raw=true)
 ## Quadro de impactos
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Captura%20de%20tela%202022-01-23%20195215.png?raw=true)
 ## Qualitativo
