@@ -5,9 +5,9 @@
 
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/or%C3%A7amento.png?raw=true)
 
-Valor por dia: 83,33 R$
-Valor por pessoa por dia: 13,89 R$
-Por hora 3 horas diárias (homem hora): 4,63 R$
+- Valor por dia: 83,33 R$
+- Valor por pessoa por dia: 13,89 R$
+- Por hora 3 horas diárias (homem hora): 4,63 R$
 
 # Padrões de qualidade
 
