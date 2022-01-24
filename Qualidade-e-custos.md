@@ -5,6 +5,10 @@
 
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/or%C3%A7amento.png?raw=true)
 
+Valor por dia: 83,33 R$
+Valor por pessoa por dia: 13,89 R$
+Por hora 3 horas diárias (homem hora): 4,63 R$
+
 # Padrões de qualidade
 
 - O código deve ter arquitetura limpa, para fácil compreensão e solução de problemas. Deve ser bem otimizado para suprir a demanda de acesso e manter a eficiência.  Com funcionamento simples para garantir o bom atendimento da pousada. 
