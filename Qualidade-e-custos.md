@@ -7,7 +7,7 @@
 
 - Valor por dia: 83,33 R$
 - Valor por pessoa por dia: 13,89 R$
-- Por hora 2 horas diárias (homem hora): 6,45 R$
+- Por hora 2 horas diárias (homem hora): 6,94 R$
 
 # Padrões de qualidade
 
