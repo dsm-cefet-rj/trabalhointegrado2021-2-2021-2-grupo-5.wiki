@@ -15,4 +15,4 @@ Abaixo, as formas das quais demonstraremos os riscos
 ## Quadro de impactos
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Captura%20de%20tela%202022-01-23%20195215.png?raw=true)
 ## Qualitativo
-![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Tabela%20Riscos.png?raw=true)
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/tabela.png?raw=true)
