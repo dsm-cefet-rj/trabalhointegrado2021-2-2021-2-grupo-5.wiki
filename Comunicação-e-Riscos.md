@@ -13,6 +13,6 @@ Abaixo, as formas das quais demonstraremos os riscos
 ## EAR
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/amogususussusususuu.png?raw=true)
 ## Quadro de impactos
-![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Captura%20de%20tela%202022-01-23%20195215.png?raw=true)
+![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/Legenda%20de%20referencias.png?raw=true)
 ## Qualitativo
 ![](https://github.com/Gabrel-Maga-23/Trabalho-GEPROJ/blob/main/tabela.png?raw=true)
